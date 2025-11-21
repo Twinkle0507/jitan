@@ -1,0 +1,17 @@
+#################   SHRI SHIDHIVINAYK NAMO NAMH       #######################
+##'''''''''''''''' GIT AND GITHUB''''''''''''''''''##
+# CLOUD PLATFROM 
+# GIT == THIS IS VERSION CONTROL SYSTEM ,GIT PHUCH THAN MAKING A CHEK POINT 
+# GITHUB = IT IS A SOFTWARE WHICH IS USEDD PLATFROM 
+
+"""                         REPO OR REPOSATORY                                """
+# FILE . TXT IS INSLIGE ,SO INSLIZATION MEANINIG TO GITHUB TO GO IS READY 
+# SECOND STEP IS ADD
+# THE THIRD STEP IS 
+# GIT COMMIT COMMAND TO GO IN THE GIT FILE
+
+# GIT INIT = INSLIZATION KARDO =MATALB GIT ENVIROMENT MAKING
+# GIT ADD = FILE NAME  . TXT
+# GIT COMMIT = "MESSAGE"
+# git status
+# git log = how many code and how many messages

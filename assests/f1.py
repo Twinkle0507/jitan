@@ -1,0 +1,1 @@
+print("good morning all of you indians")
